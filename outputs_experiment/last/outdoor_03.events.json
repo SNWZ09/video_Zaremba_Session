@@ -1,0 +1,44 @@
+[
+  {
+    "candidate_time_s": 9.476133,
+    "time_s": 11.344666666666667,
+    "decision_index": 85,
+    "outcome": "made",
+    "made_probability": 0.8822785019874573
+  },
+  {
+    "candidate_time_s": 19.285933,
+    "time_s": 21.087733333333333,
+    "decision_index": 158,
+    "outcome": "made",
+    "made_probability": 0.6737186312675476
+  },
+  {
+    "candidate_time_s": 49.049,
+    "time_s": 50.8508,
+    "decision_index": 381,
+    "outcome": "made",
+    "made_probability": 0.784358561038971
+  },
+  {
+    "candidate_time_s": 55.388667,
+    "time_s": 57.257200000000005,
+    "decision_index": 429,
+    "outcome": "missed",
+    "made_probability": 0.37715595960617065
+  },
+  {
+    "candidate_time_s": 78.411667,
+    "time_s": 80.21346666666666,
+    "decision_index": 601,
+    "outcome": "made",
+    "made_probability": 0.7533456087112427
+  },
+  {
+    "candidate_time_s": 85.218467,
+    "time_s": 87.02026666666667,
+    "decision_index": 652,
+    "outcome": "missed",
+    "made_probability": 0.38181039690971375
+  }
+]
