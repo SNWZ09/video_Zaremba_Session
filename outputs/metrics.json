@@ -1,0 +1,1116 @@
+{
+  "schema_version": 1,
+  "outcome": {
+    "last": {
+      "aggregate": {
+        "event_f1": 0.5909090909090909,
+        "event_tp": 13,
+        "event_fp": 4,
+        "event_fn": 14,
+        "end_to_end_accuracy": 0.2727272727272727,
+        "known_attempts": 22,
+        "resolved_coverage": 0.4090909090909091,
+        "brier": 0.17361440459111074,
+        "macro_f1": 0.6666666666666666,
+        "confusion": [
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "uncertain_attempts": 5
+      },
+      "recordings": {
+        "outdoor_03": {
+          "event": {
+            "tp": 6,
+            "fp": 0,
+            "fn": 6,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666
+          },
+          "known_attempts": 8,
+          "uncertain_attempts": 4,
+          "correct_detected_and_classified": 3,
+          "end_to_end_accuracy": 0.375,
+          "unknown_predictions": 0,
+          "unknown_matched_known": 0,
+          "labelled_resolved": 3,
+          "brier": 0.08319541226855402,
+          "macro_f1": 1.0,
+          "confusion_missed_made": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "median_delay_s": 1.8685333333333318,
+          "cases": [
+            {
+              "attempt_id": 1,
+              "outcome": "made",
+              "prediction": null
+            },
+            {
+              "attempt_id": 2,
+              "outcome": "uncertain",
+              "prediction": {
+                "candidate_time_s": 9.476133,
+                "time_s": 11.344666666666667,
+                "decision_index": 85,
+                "outcome": "made",
+                "made_probability": 0.8822785019874573
+              }
+            },
+            {
+              "attempt_id": 3,
+              "outcome": "uncertain",
+              "prediction": {
+                "candidate_time_s": 19.285933,
+                "time_s": 21.087733333333333,
+                "decision_index": 158,
+                "outcome": "made",
+                "made_probability": 0.6737186312675476
+              }
+            },
+            {
+              "attempt_id": 4,
+              "outcome": "uncertain",
+              "prediction": null
+            },
+            {
+              "attempt_id": 5,
+              "outcome": "made",
+              "prediction": null
+            },
+            {
+              "attempt_id": 6,
+              "outcome": "made",
+              "prediction": {
+                "candidate_time_s": 49.049,
+                "time_s": 50.8508,
+                "decision_index": 381,
+                "outcome": "made",
+                "made_probability": 0.784358561038971
+              }
+            },
+            {
+              "attempt_id": 7,
+              "outcome": "missed",
+              "prediction": {
+                "candidate_time_s": 55.388667,
+                "time_s": 57.257200000000005,
+                "decision_index": 429,
+                "outcome": "missed",
+                "made_probability": 0.37715595960617065
+              }
+            },
+            {
+              "attempt_id": 8,
+              "outcome": "made",
+              "prediction": null
+            },
+            {
+              "attempt_id": 9,
+              "outcome": "missed",
+              "prediction": null
+            },
+            {
+              "attempt_id": 10,
+              "outcome": "made",
+              "prediction": {
+                "candidate_time_s": 78.411667,
+                "time_s": 80.21346666666666,
+                "decision_index": 601,
+                "outcome": "made",
+                "made_probability": 0.7533456087112427
+              }
+            },
+            {
+              "attempt_id": 11,
+              "outcome": "uncertain",
+              "prediction": {
+                "candidate_time_s": 85.218467,
+                "time_s": 87.02026666666667,
+                "decision_index": 652,
+                "outcome": "missed",
+                "made_probability": 0.38181039690971375
+              }
+            },
+            {
+              "attempt_id": 12,
+              "outcome": "made",
+              "prediction": null
+            }
+          ]
+        },
+        "indoor_09": {
+          "event": {
+            "tp": 7,
+            "fp": 4,
+            "fn": 8,
+            "precision": 0.6363636363636364,
+            "recall": 0.4666666666666667,
+            "f1": 0.5384615384615384
+          },
+          "known_attempts": 14,
+          "uncertain_attempts": 1,
+          "correct_detected_and_classified": 3,
+          "end_to_end_accuracy": 0.21428571428571427,
+          "unknown_predictions": 0,
+          "unknown_matched_known": 0,
+          "labelled_resolved": 6,
+          "brier": 0.2188239007523891,
+          "macro_f1": 0.4857142857142857,
+          "confusion_missed_made": [
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "median_delay_s": 1.8685333333333318,
+          "cases": [
+            {
+              "attempt_id": 1,
+              "outcome": "made",
+              "prediction": null
+            },
+            {
+              "attempt_id": 2,
+              "outcome": "made",
+              "prediction": {
+                "candidate_time_s": 13.747067,
+                "time_s": 15.6156,
+                "decision_index": 117,
+                "outcome": "made",
+                "made_probability": 0.8231253623962402
+              }
+            },
+            {
+              "attempt_id": 3,
+              "outcome": "missed",
+              "prediction": {
+                "candidate_time_s": 24.024,
+                "time_s": 25.892533333333333,
+                "decision_index": 194,
+                "outcome": "missed",
+                "made_probability": 0.0882674977183342
+              }
+            },
+            {
+              "attempt_id": 4,
+              "outcome": "made",
+              "prediction": null
+            },
+            {
+              "attempt_id": 5,
+              "outcome": "missed",
+              "prediction": {
+                "candidate_time_s": 45.111733,
+                "time_s": 46.980266666666665,
+                "decision_index": 352,
+                "outcome": "missed",
+                "made_probability": 0.2741791307926178
+              }
+            },
+            {
+              "attempt_id": 6,
+              "outcome": "missed",
+              "prediction": null
+            },
+            {
+              "attempt_id": 7,
+              "outcome": "missed",
+              "prediction": {
+                "candidate_time_s": 58.391667,
+                "time_s": 60.193466666666666,
+                "decision_index": 451,
+                "outcome": "made",
+                "made_probability": 0.6285464763641357
+              }
+            },
+            {
+              "attempt_id": 8,
+              "outcome": "missed",
+              "prediction": null
+            },
+            {
+              "attempt_id": 9,
+              "outcome": "made",
+              "prediction": null
+            },
+            {
+              "attempt_id": 10,
+              "outcome": "made",
+              "prediction": null
+            },
+            {
+              "attempt_id": 11,
+              "outcome": "made",
+              "prediction": {
+                "candidate_time_s": 94.094,
+                "time_s": 95.96253333333334,
+                "decision_index": 719,
+                "outcome": "missed",
+                "made_probability": 0.2732929587364197
+              }
+            },
+            {
+              "attempt_id": 12,
+              "outcome": "uncertain",
+              "prediction": {
+                "candidate_time_s": 98.631867,
+                "time_s": 100.5004,
+                "decision_index": 753,
+                "outcome": "missed",
+                "made_probability": 0.3941221535205841
+              }
+            },
+            {
+              "attempt_id": 13,
+              "outcome": "made",
+              "prediction": {
+                "candidate_time_s": 103.5034,
+                "time_s": 105.3052,
+                "decision_index": 789,
+                "outcome": "missed",
+                "made_probability": 0.4751003682613373
+              }
+            },
+            {
+              "attempt_id": 14,
+              "outcome": "missed",
+              "prediction": null
+            },
+            {
+              "attempt_id": 15,
+              "outcome": "missed",
+              "prediction": null
+            }
+          ]
+        }
+      }
+    },
+    "mean": {
+      "aggregate": {
+        "event_f1": 0.5909090909090909,
+        "event_tp": 13,
+        "event_fp": 4,
+        "event_fn": 14,
+        "end_to_end_accuracy": 0.4090909090909091,
+        "known_attempts": 22,
+        "resolved_coverage": 0.4090909090909091,
+        "brier": 0.029318899519606686,
+        "macro_f1": 1.0,
+        "confusion": [
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            5
+          ]
+        ],
+        "uncertain_attempts": 5
+      },
+      "recordings": {
+        "outdoor_03": {
+          "event": {
+            "tp": 6,
+            "fp": 0,
+            "fn": 6,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666
+          },
+          "known_attempts": 8,
+          "uncertain_attempts": 4,
+          "correct_detected_and_classified": 3,
+          "end_to_end_accuracy": 0.375,
+          "unknown_predictions": 0,
+          "unknown_matched_known": 0,
+          "labelled_resolved": 3,
+          "brier": 0.022850960997001124,
+          "macro_f1": 1.0,
+          "confusion_missed_made": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "median_delay_s": 1.8685333333333318,
+          "cases": [
+            {
+              "attempt_id": 1,
+              "outcome": "made",
+              "prediction": null
+            },
+            {
+              "attempt_id": 2,
+              "outcome": "uncertain",
+              "prediction": {
+                "candidate_time_s": 9.476133,
+                "time_s": 11.344666666666667,
+                "decision_index": 85,
+                "outcome": "made",
+                "made_probability": 0.8909638524055481
+              }
+            },
+            {
+              "attempt_id": 3,
+              "outcome": "uncertain",
+              "prediction": {
+                "candidate_time_s": 19.285933,
+                "time_s": 21.087733333333333,
+                "decision_index": 158,
+                "outcome": "missed",
+                "made_probability": 0.20039647817611694
+              }
+            },
+            {
+              "attempt_id": 4,
+              "outcome": "uncertain",
+              "prediction": null
+            },
+            {
+              "attempt_id": 5,
+              "outcome": "made",
+              "prediction": null
+            },
+            {
+              "attempt_id": 6,
+              "outcome": "made",
+              "prediction": {
+                "candidate_time_s": 49.049,
+                "time_s": 50.8508,
+                "decision_index": 381,
+                "outcome": "made",
+                "made_probability": 0.9721169471740723
+              }
+            },
+            {
+              "attempt_id": 7,
+              "outcome": "missed",
+              "prediction": {
+                "candidate_time_s": 55.388667,
+                "time_s": 57.257200000000005,
+                "decision_index": 429,
+                "outcome": "missed",
+                "made_probability": 0.25880753993988037
+              }
+            },
+            {
+              "attempt_id": 8,
+              "outcome": "made",
+              "prediction": null
+            },
+            {
+              "attempt_id": 9,
+              "outcome": "missed",
+              "prediction": null
+            },
+            {
+              "attempt_id": 10,
+              "outcome": "made",
+              "prediction": {
+                "candidate_time_s": 78.411667,
+                "time_s": 80.21346666666666,
+                "decision_index": 601,
+                "outcome": "made",
+                "made_probability": 0.9718206524848938
+              }
+            },
+            {
+              "attempt_id": 11,
+              "outcome": "uncertain",
+              "prediction": {
+                "candidate_time_s": 85.218467,
+                "time_s": 87.02026666666667,
+                "decision_index": 652,
+                "outcome": "missed",
+                "made_probability": 0.016843445599079132
+              }
+            },
+            {
+              "attempt_id": 12,
+              "outcome": "made",
+              "prediction": null
+            }
+          ]
+        },
+        "indoor_09": {
+          "event": {
+            "tp": 7,
+            "fp": 4,
+            "fn": 8,
+            "precision": 0.6363636363636364,
+            "recall": 0.4666666666666667,
+            "f1": 0.5384615384615384
+          },
+          "known_attempts": 14,
+          "uncertain_attempts": 1,
+          "correct_detected_and_classified": 6,
+          "end_to_end_accuracy": 0.42857142857142855,
+          "unknown_predictions": 0,
+          "unknown_matched_known": 0,
+          "labelled_resolved": 6,
+          "brier": 0.03255286878090947,
+          "macro_f1": 1.0,
+          "confusion_missed_made": [
+            [
+              3,
+              0
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "median_delay_s": 1.8685333333333318,
+          "cases": [
+            {
+              "attempt_id": 1,
+              "outcome": "made",
+              "prediction": null
+            },
+            {
+              "attempt_id": 2,
+              "outcome": "made",
+              "prediction": {
+                "candidate_time_s": 13.747067,
+                "time_s": 15.6156,
+                "decision_index": 117,
+                "outcome": "made",
+                "made_probability": 0.9824761152267456
+              }
+            },
+            {
+              "attempt_id": 3,
+              "outcome": "missed",
+              "prediction": {
+                "candidate_time_s": 24.024,
+                "time_s": 25.892533333333333,
+                "decision_index": 194,
+                "outcome": "missed",
+                "made_probability": 0.00902730692178011
+              }
+            },
+            {
+              "attempt_id": 4,
+              "outcome": "made",
+              "prediction": null
+            },
+            {
+              "attempt_id": 5,
+              "outcome": "missed",
+              "prediction": {
+                "candidate_time_s": 45.111733,
+                "time_s": 46.980266666666665,
+                "decision_index": 352,
+                "outcome": "missed",
+                "made_probability": 0.03501484915614128
+              }
+            },
+            {
+              "attempt_id": 6,
+              "outcome": "missed",
+              "prediction": null
+            },
+            {
+              "attempt_id": 7,
+              "outcome": "missed",
+              "prediction": {
+                "candidate_time_s": 58.391667,
+                "time_s": 60.193466666666666,
+                "decision_index": 451,
+                "outcome": "missed",
+                "made_probability": 0.08869315683841705
+              }
+            },
+            {
+              "attempt_id": 8,
+              "outcome": "missed",
+              "prediction": null
+            },
+            {
+              "attempt_id": 9,
+              "outcome": "made",
+              "prediction": null
+            },
+            {
+              "attempt_id": 10,
+              "outcome": "made",
+              "prediction": null
+            },
+            {
+              "attempt_id": 11,
+              "outcome": "made",
+              "prediction": {
+                "candidate_time_s": 94.094,
+                "time_s": 95.96253333333334,
+                "decision_index": 719,
+                "outcome": "made",
+                "made_probability": 0.576447069644928
+              }
+            },
+            {
+              "attempt_id": 12,
+              "outcome": "uncertain",
+              "prediction": {
+                "candidate_time_s": 98.631867,
+                "time_s": 100.5004,
+                "decision_index": 753,
+                "outcome": "missed",
+                "made_probability": 0.012700297869741917
+              }
+            },
+            {
+              "attempt_id": 13,
+              "outcome": "made",
+              "prediction": {
+                "candidate_time_s": 103.5034,
+                "time_s": 105.3052,
+                "decision_index": 789,
+                "outcome": "made",
+                "made_probability": 0.9197564125061035
+              }
+            },
+            {
+              "attempt_id": 14,
+              "outcome": "missed",
+              "prediction": null
+            },
+            {
+              "attempt_id": 15,
+              "outcome": "missed",
+              "prediction": null
+            }
+          ]
+        }
+      }
+    },
+    "gru": {
+      "aggregate": {
+        "event_f1": 0.5909090909090909,
+        "event_tp": 13,
+        "event_fp": 4,
+        "event_fn": 14,
+        "end_to_end_accuracy": 0.4090909090909091,
+        "known_attempts": 22,
+        "resolved_coverage": 0.4090909090909091,
+        "brier": 5.349042901039415e-05,
+        "macro_f1": 1.0,
+        "confusion": [
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            5
+          ]
+        ],
+        "uncertain_attempts": 5
+      },
+      "recordings": {
+        "outdoor_03": {
+          "event": {
+            "tp": 6,
+            "fp": 0,
+            "fn": 6,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666
+          },
+          "known_attempts": 8,
+          "uncertain_attempts": 4,
+          "correct_detected_and_classified": 3,
+          "end_to_end_accuracy": 0.375,
+          "unknown_predictions": 0,
+          "unknown_matched_known": 0,
+          "labelled_resolved": 3,
+          "brier": 5.0759883559813326e-05,
+          "macro_f1": 1.0,
+          "confusion_missed_made": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "median_delay_s": 1.8685333333333318,
+          "cases": [
+            {
+              "attempt_id": 1,
+              "outcome": "made",
+              "prediction": null
+            },
+            {
+              "attempt_id": 2,
+              "outcome": "uncertain",
+              "prediction": {
+                "candidate_time_s": 9.476133,
+                "time_s": 11.344666666666667,
+                "decision_index": 85,
+                "outcome": "made",
+                "made_probability": 0.9949823021888733
+              }
+            },
+            {
+              "attempt_id": 3,
+              "outcome": "uncertain",
+              "prediction": {
+                "candidate_time_s": 19.285933,
+                "time_s": 21.087733333333333,
+                "decision_index": 158,
+                "outcome": "made",
+                "made_probability": 0.9870140552520752
+              }
+            },
+            {
+              "attempt_id": 4,
+              "outcome": "uncertain",
+              "prediction": null
+            },
+            {
+              "attempt_id": 5,
+              "outcome": "made",
+              "prediction": null
+            },
+            {
+              "attempt_id": 6,
+              "outcome": "made",
+              "prediction": {
+                "candidate_time_s": 49.049,
+                "time_s": 50.8508,
+                "decision_index": 381,
+                "outcome": "made",
+                "made_probability": 0.9933766722679138
+              }
+            },
+            {
+              "attempt_id": 7,
+              "outcome": "missed",
+              "prediction": {
+                "candidate_time_s": 55.388667,
+                "time_s": 57.257200000000005,
+                "decision_index": 429,
+                "outcome": "missed",
+                "made_probability": 0.008408543653786182
+              }
+            },
+            {
+              "attempt_id": 8,
+              "outcome": "made",
+              "prediction": null
+            },
+            {
+              "attempt_id": 9,
+              "outcome": "missed",
+              "prediction": null
+            },
+            {
+              "attempt_id": 10,
+              "outcome": "made",
+              "prediction": {
+                "candidate_time_s": 78.411667,
+                "time_s": 80.21346666666666,
+                "decision_index": 601,
+                "outcome": "made",
+                "made_probability": 0.9938593506813049
+              }
+            },
+            {
+              "attempt_id": 11,
+              "outcome": "uncertain",
+              "prediction": {
+                "candidate_time_s": 85.218467,
+                "time_s": 87.02026666666667,
+                "decision_index": 652,
+                "outcome": "missed",
+                "made_probability": 0.00483983289450407
+              }
+            },
+            {
+              "attempt_id": 12,
+              "outcome": "made",
+              "prediction": null
+            }
+          ]
+        },
+        "indoor_09": {
+          "event": {
+            "tp": 7,
+            "fp": 4,
+            "fn": 8,
+            "precision": 0.6363636363636364,
+            "recall": 0.4666666666666667,
+            "f1": 0.5384615384615384
+          },
+          "known_attempts": 14,
+          "uncertain_attempts": 1,
+          "correct_detected_and_classified": 6,
+          "end_to_end_accuracy": 0.42857142857142855,
+          "unknown_predictions": 0,
+          "unknown_matched_known": 0,
+          "labelled_resolved": 6,
+          "brier": 5.4855701735684564e-05,
+          "macro_f1": 1.0,
+          "confusion_missed_made": [
+            [
+              3,
+              0
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "median_delay_s": 1.8685333333333318,
+          "cases": [
+            {
+              "attempt_id": 1,
+              "outcome": "made",
+              "prediction": null
+            },
+            {
+              "attempt_id": 2,
+              "outcome": "made",
+              "prediction": {
+                "candidate_time_s": 13.747067,
+                "time_s": 15.6156,
+                "decision_index": 117,
+                "outcome": "made",
+                "made_probability": 0.9940152764320374
+              }
+            },
+            {
+              "attempt_id": 3,
+              "outcome": "missed",
+              "prediction": {
+                "candidate_time_s": 24.024,
+                "time_s": 25.892533333333333,
+                "decision_index": 194,
+                "outcome": "missed",
+                "made_probability": 0.00469365157186985
+              }
+            },
+            {
+              "attempt_id": 4,
+              "outcome": "made",
+              "prediction": null
+            },
+            {
+              "attempt_id": 5,
+              "outcome": "missed",
+              "prediction": {
+                "candidate_time_s": 45.111733,
+                "time_s": 46.980266666666665,
+                "decision_index": 352,
+                "outcome": "missed",
+                "made_probability": 0.005402530077844858
+              }
+            },
+            {
+              "attempt_id": 6,
+              "outcome": "missed",
+              "prediction": null
+            },
+            {
+              "attempt_id": 7,
+              "outcome": "missed",
+              "prediction": {
+                "candidate_time_s": 58.391667,
+                "time_s": 60.193466666666666,
+                "decision_index": 451,
+                "outcome": "missed",
+                "made_probability": 0.00830648373812437
+              }
+            },
+            {
+              "attempt_id": 8,
+              "outcome": "missed",
+              "prediction": null
+            },
+            {
+              "attempt_id": 9,
+              "outcome": "made",
+              "prediction": null
+            },
+            {
+              "attempt_id": 10,
+              "outcome": "made",
+              "prediction": null
+            },
+            {
+              "attempt_id": 11,
+              "outcome": "made",
+              "prediction": {
+                "candidate_time_s": 94.094,
+                "time_s": 95.96253333333334,
+                "decision_index": 719,
+                "outcome": "made",
+                "made_probability": 0.989421546459198
+              }
+            },
+            {
+              "attempt_id": 12,
+              "outcome": "uncertain",
+              "prediction": {
+                "candidate_time_s": 98.631867,
+                "time_s": 100.5004,
+                "decision_index": 753,
+                "outcome": "missed",
+                "made_probability": 0.005682365503162146
+              }
+            },
+            {
+              "attempt_id": 13,
+              "outcome": "made",
+              "prediction": {
+                "candidate_time_s": 103.5034,
+                "time_s": 105.3052,
+                "decision_index": 789,
+                "outcome": "made",
+                "made_probability": 0.9921770691871643
+              }
+            },
+            {
+              "attempt_id": 14,
+              "outcome": "missed",
+              "prediction": null
+            },
+            {
+              "attempt_id": 15,
+              "outcome": "missed",
+              "prediction": null
+            }
+          ]
+        }
+      }
+    }
+  },
+  "people": {
+    "aggregate": {
+      "idf1": 0.39979041131778886,
+      "mota": 0.14836601307189545,
+      "num_switches": 54.0,
+      "num_false_positives": 1003.0,
+      "num_misses": 246.0,
+      "recall": 0.8392156862745098,
+      "retrieval_top1": 0.918918918918919
+    },
+    "gaps_aggregate": {
+      "idf1": 0.33289159819772063,
+      "mota": 0.0934640522875817,
+      "num_switches": 56.0,
+      "num_false_positives": 1022.0,
+      "num_misses": 309.0,
+      "recall": 0.7980392156862746
+    },
+    "iou_aggregate": {
+      "idf1": 0.34354880247231523,
+      "mota": 0.21111111111111114,
+      "num_switches": 84.0,
+      "num_false_positives": 973.0,
+      "num_misses": 150.0,
+      "recall": 0.9019607843137255
+    },
+    "iou_gaps_aggregate": {
+      "idf1": 0.20474934036939313,
+      "mota": 0.16797385620915029,
+      "num_switches": 103.0,
+      "num_false_positives": 950.0,
+      "num_misses": 220.0,
+      "recall": 0.8562091503267973
+    },
+    "clips": {
+      "basket_S1T1_pre": {
+        "normal": {
+          "idf1": 0.44396240057845265,
+          "mota": 0.03968253968253965,
+          "num_switches": 7.0,
+          "num_false_positives": 426.0,
+          "num_misses": 51.0,
+          "recall": 0.8988095238095238
+        },
+        "iou_normal": {
+          "idf1": 0.3349217154526889,
+          "mota": -0.11111111111111116,
+          "num_switches": 15.0,
+          "num_false_positives": 503.0,
+          "num_misses": 42.0,
+          "recall": 0.9166666666666666
+        },
+        "gaps": {
+          "idf1": 0.4839650145772595,
+          "mota": -0.04365079365079372,
+          "num_switches": 6.0,
+          "num_false_positives": 442.0,
+          "num_misses": 78.0,
+          "recall": 0.8452380952380952
+        },
+        "iou_gaps": {
+          "idf1": 0.23792862141357593,
+          "mota": -0.1626984126984128,
+          "num_switches": 25.0,
+          "num_false_positives": 491.0,
+          "num_misses": 70.0,
+          "recall": 0.8611111111111112
+        },
+        "retrieval": {
+          "natural": {
+            "known": 150,
+            "unknown": 0,
+            "top1_correct": 141,
+            "accepted_correct_known": 117,
+            "rejected_unknown": 0,
+            "false_accept_unknown": 0
+          },
+          "controlled_unknown": {
+            "known": 123,
+            "unknown": 27,
+            "top1_correct": 119,
+            "accepted_correct_known": 93,
+            "rejected_unknown": 6,
+            "false_accept_unknown": 21
+          },
+          "threshold": 0.3,
+          "matched_detections": 452,
+          "unmatched_detections": 385
+        }
+      },
+      "basket_S4T1_post": {
+        "normal": {
+          "idf1": 0.37400367872470874,
+          "mota": 0.06349206349206349,
+          "num_switches": 27.0,
+          "num_false_positives": 467.0,
+          "num_misses": 96.0,
+          "recall": 0.8476190476190476
+        },
+        "iou_normal": {
+          "idf1": 0.3374233128834356,
+          "mota": 0.19365079365079363,
+          "num_switches": 28.0,
+          "num_false_positives": 425.0,
+          "num_misses": 55.0,
+          "recall": 0.9126984126984127
+        },
+        "gaps": {
+          "idf1": 0.332719459791283,
+          "mota": 0.0,
+          "num_switches": 27.0,
+          "num_false_positives": 486.0,
+          "num_misses": 117.0,
+          "recall": 0.8142857142857143
+        },
+        "iou_gaps": {
+          "idf1": 0.2226438962681847,
+          "mota": 0.17142857142857137,
+          "num_switches": 35.0,
+          "num_false_positives": 404.0,
+          "num_misses": 83.0,
+          "recall": 0.8682539682539683
+        },
+        "retrieval": {
+          "natural": {
+            "known": 187,
+            "unknown": 0,
+            "top1_correct": 175,
+            "accepted_correct_known": 166,
+            "rejected_unknown": 0,
+            "false_accept_unknown": 0
+          },
+          "controlled_unknown": {
+            "known": 156,
+            "unknown": 31,
+            "top1_correct": 154,
+            "accepted_correct_known": 142,
+            "rejected_unknown": 3,
+            "false_accept_unknown": 28
+          },
+          "threshold": 0.3,
+          "matched_detections": 557,
+          "unmatched_detections": 285
+        }
+      },
+      "basket_S6T2_post": {
+        "normal": {
+          "idf1": 0.41903019213174747,
+          "mota": 0.20777777777777773,
+          "num_switches": 27.0,
+          "num_false_positives": 536.0,
+          "num_misses": 150.0,
+          "recall": 0.8333333333333334
+        },
+        "iou_normal": {
+          "idf1": 0.3479804704837994,
+          "mota": 0.22333333333333338,
+          "num_switches": 56.0,
+          "num_false_positives": 548.0,
+          "num_misses": 95.0,
+          "recall": 0.8944444444444445
+        },
+        "gaps": {
+          "idf1": 0.33302238805970147,
+          "mota": 0.15888888888888886,
+          "num_switches": 29.0,
+          "num_false_positives": 536.0,
+          "num_misses": 192.0,
+          "recall": 0.7866666666666666
+        },
+        "iou_gaps": {
+          "idf1": 0.19194205522861024,
+          "mota": 0.16555555555555557,
+          "num_switches": 68.0,
+          "num_false_positives": 546.0,
+          "num_misses": 137.0,
+          "recall": 0.8477777777777777
+        },
+        "retrieval": {
+          "natural": {
+            "known": 257,
+            "unknown": 0,
+            "top1_correct": 233,
+            "accepted_correct_known": 225,
+            "rejected_unknown": 0,
+            "false_accept_unknown": 0
+          },
+          "controlled_unknown": {
+            "known": 209,
+            "unknown": 48,
+            "top1_correct": 203,
+            "accepted_correct_known": 195,
+            "rejected_unknown": 7,
+            "false_accept_unknown": 41
+          },
+          "threshold": 0.3,
+          "matched_detections": 782,
+          "unmatched_detections": 351
+        }
+      }
+    }
+  }
+}
