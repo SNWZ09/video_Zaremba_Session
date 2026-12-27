@@ -1,0 +1,163 @@
+{
+  "video_id": "indoor_09",
+  "status": "instructor_reviewed_outcomes; coarse_reference_times",
+  "reviewer": "Максим",
+  "review_exported_at": "2026-09-22T13:35:31.973Z",
+  "outcome_count": {
+    "made": 7,
+    "missed": 7,
+    "uncertain": 1
+  },
+  "attempts": [
+    {
+      "attempt_id": 1,
+      "reference_frame": 184,
+      "reference_time_s": 3.069733333333333,
+      "reference_tolerance_frames": 6,
+      "timing_status": "coarse_needs_refinement",
+      "outcome": "made",
+      "outcome_status": "instructor_reviewed",
+      "notes": ""
+    },
+    {
+      "attempt_id": 2,
+      "reference_frame": 826,
+      "reference_time_s": 13.780433333333333,
+      "reference_tolerance_frames": 6,
+      "timing_status": "coarse_needs_refinement",
+      "outcome": "made",
+      "outcome_status": "instructor_reviewed",
+      "notes": ""
+    },
+    {
+      "attempt_id": 3,
+      "reference_frame": 1440,
+      "reference_time_s": 24.024,
+      "reference_tolerance_frames": 6,
+      "timing_status": "coarse_needs_refinement",
+      "outcome": "missed",
+      "outcome_status": "instructor_reviewed",
+      "notes": ""
+    },
+    {
+      "attempt_id": 4,
+      "reference_frame": 1936,
+      "reference_time_s": 32.29893333333333,
+      "reference_tolerance_frames": 6,
+      "timing_status": "coarse_needs_refinement",
+      "outcome": "made",
+      "outcome_status": "instructor_reviewed",
+      "notes": ""
+    },
+    {
+      "attempt_id": 5,
+      "reference_frame": 2702,
+      "reference_time_s": 45.07836666666667,
+      "reference_tolerance_frames": 6,
+      "timing_status": "coarse_needs_refinement",
+      "outcome": "missed",
+      "outcome_status": "instructor_reviewed",
+      "notes": ""
+    },
+    {
+      "attempt_id": 6,
+      "reference_frame": 3068,
+      "reference_time_s": 51.184466666666665,
+      "reference_tolerance_frames": 6,
+      "timing_status": "coarse_needs_refinement",
+      "outcome": "missed",
+      "outcome_status": "instructor_reviewed",
+      "notes": ""
+    },
+    {
+      "attempt_id": 7,
+      "reference_frame": 3492,
+      "reference_time_s": 58.2582,
+      "reference_tolerance_frames": 6,
+      "timing_status": "coarse_needs_refinement",
+      "outcome": "missed",
+      "outcome_status": "instructor_reviewed",
+      "notes": ""
+    },
+    {
+      "attempt_id": 8,
+      "reference_frame": 4176,
+      "reference_time_s": 69.6696,
+      "reference_tolerance_frames": 6,
+      "timing_status": "coarse_needs_refinement",
+      "outcome": "missed",
+      "outcome_status": "instructor_reviewed",
+      "notes": ""
+    },
+    {
+      "attempt_id": 9,
+      "reference_frame": 4942,
+      "reference_time_s": 82.44903333333333,
+      "reference_tolerance_frames": 6,
+      "timing_status": "coarse_needs_refinement",
+      "outcome": "made",
+      "outcome_status": "instructor_reviewed",
+      "notes": ""
+    },
+    {
+      "attempt_id": 10,
+      "reference_frame": 5285,
+      "reference_time_s": 88.17141666666667,
+      "reference_tolerance_frames": 6,
+      "timing_status": "coarse_needs_refinement",
+      "outcome": "made",
+      "outcome_status": "instructor_reviewed",
+      "notes": ""
+    },
+    {
+      "attempt_id": 11,
+      "reference_frame": 5603,
+      "reference_time_s": 93.47671666666668,
+      "reference_tolerance_frames": 6,
+      "timing_status": "coarse_needs_refinement",
+      "outcome": "made",
+      "outcome_status": "instructor_reviewed",
+      "notes": ""
+    },
+    {
+      "attempt_id": 12,
+      "reference_frame": 5912,
+      "reference_time_s": 98.63186666666667,
+      "reference_tolerance_frames": 6,
+      "timing_status": "coarse_needs_refinement",
+      "outcome": "uncertain",
+      "outcome_status": "instructor_reviewed",
+      "notes": ""
+    },
+    {
+      "attempt_id": 13,
+      "reference_frame": 6209,
+      "reference_time_s": 103.58681666666666,
+      "reference_tolerance_frames": 6,
+      "timing_status": "coarse_needs_refinement",
+      "outcome": "made",
+      "outcome_status": "instructor_reviewed",
+      "notes": ""
+    },
+    {
+      "attempt_id": 14,
+      "reference_frame": 6531,
+      "reference_time_s": 108.95885,
+      "reference_tolerance_frames": 6,
+      "timing_status": "coarse_needs_refinement",
+      "outcome": "missed",
+      "outcome_status": "instructor_reviewed",
+      "notes": ""
+    },
+    {
+      "attempt_id": 15,
+      "reference_frame": 6823,
+      "reference_time_s": 113.83038333333333,
+      "reference_tolerance_frames": 6,
+      "timing_status": "coarse_needs_refinement",
+      "outcome": "missed",
+      "outcome_status": "instructor_reviewed",
+      "notes": ""
+    }
+  ]
+}

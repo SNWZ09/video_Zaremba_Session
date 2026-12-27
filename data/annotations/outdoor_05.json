@@ -1,0 +1,143 @@
+{
+  "video_id": "outdoor_05",
+  "status": "instructor_reviewed_outcomes; coarse_reference_times",
+  "reviewer": "Максим",
+  "review_exported_at": "2026-09-22T13:35:31.973Z",
+  "outcome_count": {
+    "made": 7,
+    "missed": 5,
+    "uncertain": 1
+  },
+  "attempts": [
+    {
+      "attempt_id": 1,
+      "reference_frame": 317,
+      "reference_time_s": 5.288616666666667,
+      "reference_tolerance_frames": 6,
+      "timing_status": "coarse_needs_refinement",
+      "outcome": "made",
+      "outcome_status": "instructor_reviewed",
+      "notes": ""
+    },
+    {
+      "attempt_id": 2,
+      "reference_frame": 720,
+      "reference_time_s": 12.012,
+      "reference_tolerance_frames": 6,
+      "timing_status": "coarse_needs_refinement",
+      "outcome": "made",
+      "outcome_status": "instructor_reviewed",
+      "notes": ""
+    },
+    {
+      "attempt_id": 3,
+      "reference_frame": 1184,
+      "reference_time_s": 19.753066666666665,
+      "reference_tolerance_frames": 6,
+      "timing_status": "coarse_needs_refinement",
+      "outcome": "made",
+      "outcome_status": "instructor_reviewed",
+      "notes": ""
+    },
+    {
+      "attempt_id": 4,
+      "reference_frame": 1605,
+      "reference_time_s": 26.77675,
+      "reference_tolerance_frames": 6,
+      "timing_status": "coarse_needs_refinement",
+      "outcome": "missed",
+      "outcome_status": "instructor_reviewed",
+      "notes": ""
+    },
+    {
+      "attempt_id": 5,
+      "reference_frame": 1914,
+      "reference_time_s": 31.9319,
+      "reference_tolerance_frames": 6,
+      "timing_status": "coarse_needs_refinement",
+      "outcome": "missed",
+      "outcome_status": "instructor_reviewed",
+      "notes": ""
+    },
+    {
+      "attempt_id": 6,
+      "reference_frame": 2260,
+      "reference_time_s": 37.70433333333333,
+      "reference_tolerance_frames": 6,
+      "timing_status": "coarse_needs_refinement",
+      "outcome": "missed",
+      "outcome_status": "instructor_reviewed",
+      "notes": ""
+    },
+    {
+      "attempt_id": 7,
+      "reference_frame": 2581,
+      "reference_time_s": 43.05968333333333,
+      "reference_tolerance_frames": 6,
+      "timing_status": "coarse_needs_refinement",
+      "outcome": "made",
+      "outcome_status": "instructor_reviewed",
+      "notes": ""
+    },
+    {
+      "attempt_id": 8,
+      "reference_frame": 3096,
+      "reference_time_s": 51.6516,
+      "reference_tolerance_frames": 6,
+      "timing_status": "coarse_needs_refinement",
+      "outcome": "missed",
+      "outcome_status": "instructor_reviewed",
+      "notes": ""
+    },
+    {
+      "attempt_id": 9,
+      "reference_frame": 3459,
+      "reference_time_s": 57.70765,
+      "reference_tolerance_frames": 6,
+      "timing_status": "coarse_needs_refinement",
+      "outcome": "uncertain",
+      "outcome_status": "instructor_reviewed",
+      "notes": ""
+    },
+    {
+      "attempt_id": 10,
+      "reference_frame": 4071,
+      "reference_time_s": 67.91785,
+      "reference_tolerance_frames": 6,
+      "timing_status": "coarse_needs_refinement",
+      "outcome": "missed",
+      "outcome_status": "instructor_reviewed",
+      "notes": ""
+    },
+    {
+      "attempt_id": 11,
+      "reference_frame": 4405,
+      "reference_time_s": 73.49008333333333,
+      "reference_tolerance_frames": 6,
+      "timing_status": "coarse_needs_refinement",
+      "outcome": "made",
+      "outcome_status": "instructor_reviewed",
+      "notes": ""
+    },
+    {
+      "attempt_id": 12,
+      "reference_frame": 4776,
+      "reference_time_s": 79.67960000000001,
+      "reference_tolerance_frames": 6,
+      "timing_status": "coarse_needs_refinement",
+      "outcome": "made",
+      "outcome_status": "instructor_reviewed",
+      "notes": ""
+    },
+    {
+      "attempt_id": 13,
+      "reference_frame": 5192,
+      "reference_time_s": 86.61986666666667,
+      "reference_tolerance_frames": 6,
+      "timing_status": "coarse_needs_refinement",
+      "outcome": "made",
+      "outcome_status": "instructor_reviewed",
+      "notes": ""
+    }
+  ]
+}

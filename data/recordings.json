@@ -1,0 +1,150 @@
+{
+  "version": "basketball_cpu_v3",
+  "status": "reviewed labels; numeric core data; licensed TrackID videos in people_starter",
+  "recordings": [
+    {
+      "sample_id": "outdoor_01",
+      "source_group": "outdoor_01",
+      "split": "train",
+      "features": "data/features/outdoor_01.npz",
+      "detections": "data/detections/outdoor_01.csv",
+      "annotations": "data/annotations/outdoor_01.json",
+      "feature_sha256": "6e41387fd0a60e688549b692ae43cbca563aece8f31dd2168cfce5c7e43b9fca",
+      "fps": 59.94005994005994,
+      "rim_bbox": [
+        750.5,
+        682.8,
+        828.6,
+        770.6
+      ],
+      "annotation_sha256": "4771ec41deef360931576caf61c673fb01b689e190acb2f4b87f837fd570a5df",
+      "detections_sha256": "498fd1db7e55af3b1879813a49555d5911032d6b45b9a0f17e76861b8b41f20a",
+      "instructor_annotation_sha256": "80cd5bb92074d180065dedcf8a820c868c36c7602fd7a91e0a214e1456b8d5be",
+      "outcome_counts": {
+        "missed": 6,
+        "made": 9,
+        "uncertain": 1
+      }
+    },
+    {
+      "sample_id": "indoor_13",
+      "source_group": "indoor_13",
+      "split": "train",
+      "features": "data/features/indoor_13.npz",
+      "detections": "data/detections/indoor_13.csv",
+      "annotations": "data/annotations/indoor_13.json",
+      "feature_sha256": "800ffa001cbe1a0b5bdc47f73f3fe7ce36173d8c1b6d5b061843d7afda6fa0db",
+      "fps": 59.94005994005994,
+      "rim_bbox": [
+        785.7,
+        675.5,
+        861.6,
+        718.9
+      ],
+      "annotation_sha256": "9a5a6947baa82309b74743df970ab7d069d59740e6aab001659f6e85d82dbafa",
+      "detections_sha256": "583c3da883f37e1e0f753ab45d47951b5b4d8bb8d2ccee56cdca98e2d95b51ee",
+      "instructor_annotation_sha256": "3aa27155bfde72fc79ebd0e70fb4c1281ae6e3b178296f3b14eaa06930b9a0d6",
+      "outcome_counts": {
+        "uncertain": 3,
+        "made": 8,
+        "missed": 8
+      }
+    },
+    {
+      "sample_id": "outdoor_03",
+      "source_group": "outdoor_03",
+      "split": "validation",
+      "features": "data/features/outdoor_03.npz",
+      "detections": "data/detections/outdoor_03.csv",
+      "annotations": "data/annotations/outdoor_03.json",
+      "feature_sha256": "43a9f86a860c39a54e173b8056e088007aca4d47f3820b140ea81ba207109945",
+      "fps": 59.94005994005994,
+      "rim_bbox": [
+        382.132,
+        791.052,
+        453.619,
+        829.956
+      ],
+      "annotation_sha256": "0ed2c89e40c2d7ba3e9d9d3c2fc4a7e541961c16adc3603edc389686ad8e9924",
+      "detections_sha256": "dffe864ea25747e476b28c25a29f5b8c5e5b987b6112eb53424906fdc5392221",
+      "instructor_annotation_sha256": "fc60da84274e82d6f1c060234b5521593dc716e3d7bb2fce1e632addffe4361d",
+      "outcome_counts": {
+        "made": 6,
+        "uncertain": 4,
+        "missed": 2
+      }
+    },
+    {
+      "sample_id": "outdoor_05",
+      "source_group": "outdoor_05",
+      "split": "train",
+      "features": "data/features/outdoor_05.npz",
+      "detections": "data/detections/outdoor_05.csv",
+      "annotations": "data/annotations/outdoor_05.json",
+      "feature_sha256": "2ecf31d9852f822598094b13a7ead24aa2835b59f6136ef7b88652f88ab127ce",
+      "fps": 59.94005994005994,
+      "rim_bbox": [
+        761.776,
+        574.075,
+        839.356,
+        635.666
+      ],
+      "annotation_sha256": "d95b6345b7bc1e242335e1acf2ea756997718d81f47ac6c88eff084964de30d2",
+      "detections_sha256": "2a74f56baa3b706bbc15e002358c57a1d975fcc0c74f8ed6195efa8e04ab8b60",
+      "instructor_annotation_sha256": "d3385e853bfb63348b71c1a48a9a40c9a8aaabdb344548cedccfa882404a1df7",
+      "outcome_counts": {
+        "made": 7,
+        "missed": 5,
+        "uncertain": 1
+      }
+    },
+    {
+      "sample_id": "indoor_09",
+      "source_group": "indoor_09",
+      "split": "validation",
+      "features": "data/features/indoor_09.npz",
+      "detections": "data/detections/indoor_09.csv",
+      "annotations": "data/annotations/indoor_09.json",
+      "feature_sha256": "9fb824d8d132b6b5edecc2d93000a7aac3a2c7dd94b9e75cf47c777f80a8be96",
+      "fps": 59.94005994005994,
+      "rim_bbox": [
+        538.779,
+        604.938,
+        613.889,
+        655.487
+      ],
+      "annotation_sha256": "7c6b2168efc8e6fde4e44d5ec3dfb8df9509417b5736b85685c3a427877fe631",
+      "detections_sha256": "e28fbeb3fa79ac09834f63c5cfd5794fd121ec1a9c2633e30b534efd61a6203a",
+      "instructor_annotation_sha256": "63c3a2260061879dc023362706bb059b77c59b7dfd40960b0f4bb4bdd38abf59",
+      "outcome_counts": {
+        "made": 7,
+        "missed": 7,
+        "uncertain": 1
+      }
+    },
+    {
+      "sample_id": "indoor_11",
+      "source_group": "indoor_11",
+      "split": "train",
+      "features": "data/features/indoor_11.npz",
+      "detections": "data/detections/indoor_11.csv",
+      "annotations": "data/annotations/indoor_11.json",
+      "feature_sha256": "61ec6602b6b062461cc47e7b93cd8fa3e81d3af3d932fd003a9d3a8332d19805",
+      "fps": 59.94005994005994,
+      "rim_bbox": [
+        382.75,
+        626.133,
+        460.388,
+        683.548
+      ],
+      "annotation_sha256": "0f6c72db3da0ffd06d30d56dd3a526d1f8ffdca6a4f2e3ef2a346e4ca63e0a32",
+      "detections_sha256": "a969ef0aa2429e6f8a04d4da4f56f8a2031909ecf71e3fc81098446b2a286655",
+      "instructor_annotation_sha256": "20d3662dbe3180080a30d75259d090d2ccd2bea25c37b71cfd1f857261309868",
+      "outcome_counts": {
+        "missed": 8,
+        "made": 4,
+        "uncertain": 2
+      }
+    }
+  ]
+}
